@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="app.view.PrivacyOnboardingController">
+
+    <center>
+        <ScrollPane fx:id="scrollPane" fitToWidth="true" styleClass="edge-to-edge">
+            <VBox spacing="24" alignment="TOP_CENTER">
+                <padding>
+                    <Insets top="32" right="32" bottom="32" left="32"/>
+                </padding>
+
+                <VBox spacing="8" alignment="CENTER">
+                    <Label text="Welcome to SafeX" styleClass="onboarding-title"/>
+                    <Label text="Before you get started, please review this prototype legal and privacy content. You will choose a privacy profile next."
+                           styleClass="onboarding-subtitle" wrapText="true"/>
+                </VBox>
+
+                <VBox spacing="12" styleClass="onboarding-section">
+                    <Label text="1. Terms &amp; Conditions Summary" styleClass="legal-title"/>
+                    <Label text="This academic prototype summary demonstrates the type of terms a production service would need. It is not formal legal advice or approved production terms."
+                           styleClass="muted-text" wrapText="true" maxWidth="520"/>
+
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="What are these Terms and who do they apply to?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="This prototype content illustrates how a production SafeX service might explain responsibilities between the user and the service provider." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="What do the Services do (and not do)?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="The Services support test booking, delivery of test results, prescription management, secure notifications, and private communications with clinics/healthcare professionals. The Services do not provide public posting, public social feeds, or public comments." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="Who can use the Services?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="You must be at least 18 years old, have legal capacity to enter into these Terms, and provide accurate information." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="What are the main rules for using the Services?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="You must not misuse the Services (for example, unlawful activity, impersonation, interfering with systems or accounts, security circumvention, malware, spam, scraping/bots without permission, or reverse engineering)." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="Who owns the Services and what rights do you get?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="A production service would need clear ownership and usage terms. This project documentation is included only to support the academic prototype workflow." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="Can SafeX suspend or terminate access?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="A production service would need governance rules for misuse, suspension, and account termination. These controls are represented here as prototype content." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="Is the Services' information medical advice?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="No. Information and features are for general informational purposes and are not a substitute for professional medical advice, diagnosis, or treatment. SafeX is not a healthcare provider." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="What law applies and how are disputes handled?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="A production deployment would require formally reviewed jurisdiction and dispute-resolution terms before use." wrapText="true"/>
+                    </VBox>
+
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <padding><Insets top="6" bottom="6"/></padding>
+                        <Label text="Terms (full) (PDF)"/>
+                        <Button onAction="#openTermsPdf" styleClass="secondary-button" text="Open PDF"/>
+                    </HBox>
+
+                    <HBox spacing="8" alignment="CENTER_LEFT">
+                        <CheckBox fx:id="agreeCheckBox"/>
+                        <Label text="I have read and accept the Terms &amp; Conditions"/>
+                    </HBox>
+                </VBox>
+
+                <VBox spacing="12" styleClass="onboarding-section">
+                    <Label text="2. Privacy Policy Summary" styleClass="legal-title"/>
+                    <Label text="This academic prototype summary demonstrates privacy concepts used by SafeX. It is not a production privacy notice or formal legal advice."
+                           styleClass="muted-text" wrapText="true" maxWidth="520"/>
+
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="What personal information do we process?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="Do we process any sensitive personal information?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="Some of the information we process may be considered special category data (for example health data). We process special category data only where we have a lawful basis and, for health data, only where we have your explicit consent or processing is otherwise permitted under applicable law." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="Do we collect any information from third parties?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="We may receive limited personal and health-related information from healthcare providers, clinics, or laboratories when you use the Services to book tests, receive results, or manage treatment." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="How do we process your information?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="We process your information to provide, improve, and administer our Services, communicate with you, for safety and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="In what situations and with which parties do we share personal information?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="We may share information with healthcare providers, service partners, and in limited situations described in the full Privacy Policy." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="How do we keep your information safe?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="We use organisational and technical measures to protect your personal information, but cannot guarantee absolute security." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="What are your rights?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="Depending where you live, you have rights to access, correct, delete, and restrict processing of your personal data; and to withdraw consent where processing is based on consent." wrapText="true"/>
+                    </VBox>
+                    <VBox maxWidth="520" spacing="4">
+                        <Label styleClass="legal-question" text="How do you exercise your rights?" wrapText="true"/>
+                        <Label styleClass="legal-answer" text="The prototype demonstrates privacy and data controls inside the app. A production service would need a formally approved contact and rights-handling process." wrapText="true"/>
+                    </VBox>
+
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <padding><Insets top="6" bottom="6"/></padding>
+                        <Label text="Privacy Notice (full) (PDF)"/>
+                        <Button onAction="#openPrivacyPdf" styleClass="secondary-button" text="Open PDF"/>
+                    </HBox>
+
+                    <HBox spacing="8" alignment="CENTER_LEFT">
+                        <CheckBox fx:id="privacyPolicyCheckBox"/>
+                        <Label text="I have read and accept the Privacy Policy"/>
+                    </HBox>
+                </VBox>
+
+                <VBox alignment="CENTER">
+                    <Button fx:id="continueBtn" text="Choose Privacy Profile" styleClass="primary-button"
+                            onAction="#handleContinue" prefWidth="200"/>
+                </VBox>
+
+            </VBox>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

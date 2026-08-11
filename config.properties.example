@@ -1,0 +1,17 @@
+# SafeX local email configuration example.
+#
+# Public/demo mode uses mock email delivery by default. Do not place real
+# SMTP credentials in tracked files.
+#
+# Recommended for real local SMTP testing:
+#   SAFEX_EMAIL_MODE=smtp
+#   SAFEX_SMTP_ADDRESS=your-smtp-user@example.com
+#   SAFEX_SMTP_PASSWORD=your-app-password
+#
+# Optional ignored local file usage:
+#   1. Copy this file to config.properties
+#   2. Keep config.properties untracked
+#   3. Set SAFEX_EMAIL_MODE=smtp only when you intend to send real email
+
+email.address=your-smtp-user@example.com
+email.password=replace-with-local-app-password

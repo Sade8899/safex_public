@@ -1,0 +1,79 @@
+# Build output
+target/
+out/
+build/
+dist/
+.dist/
+
+# Maven / Java tooling
+.mvn/timing.properties
+M2_REPO/
+dependency-reduced-pom.xml
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and editor metadata
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+*.iml
+.cl*/
+
+# Local automation/helper output
+.github/appmod/
+.github/java-upgrade/
+.github/modernize/
+
+# Local configuration and credentials
+config.properties
+src/main/resources/config.properties
+clinic_hours.txt
+*.env
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Local and populated databases
+useraccounts.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs, reports, and generated evidence
+*.log
+logs/
+test-logs/
+surefire-reports/
+failsafe-reports/
+coverage/
+site/
+reports/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local exports and generated packages
+*.csv
+*.zip
+*.tar
+*.tar.gz

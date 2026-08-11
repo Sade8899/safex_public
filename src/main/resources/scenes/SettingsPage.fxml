@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane minHeight="650" minWidth="900" styleClass="patient-dashboard-shell" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.SettingsPageController">
+   <top>
+      <BorderPane>
+         <styleClass>
+            <String fx:value="app-header" />
+            <String fx:value="patient-dashboard-header" />
+         </styleClass>
+         <center>
+            <VBox alignment="CENTER" spacing="2">
+               <Label fx:id="welcomeLabel" styleClass="patient-welcome-label" />
+               <Label styleClass="patient-subtitle-label" text="Settings" />
+            </VBox>
+         </center>
+         <left>
+            <VBox prefHeight="0.0" prefWidth="44.0" BorderPane.alignment="CENTER">
+               <children>
+                  <Button fx:id="homeButton" onAction="#handleBackToDashboard" styleClass="icon-button">
+                     <graphic>
+                        <ImageView fitHeight="28" fitWidth="28" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/Home.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+               </children>
+            </VBox>
+         </left>
+      </BorderPane>
+   </top>
+   <center>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="dashboard-scroll-pane">
+         <content>
+            <VBox alignment="CENTER" spacing="18">
+               <padding>
+                  <Insets bottom="24" left="24" right="24" top="24" />
+               </padding>
+               <children>
+                  <VBox maxWidth="860" spacing="8" styleClass="patient-hero-card">
+                     <children>
+                        <Label styleClass="patient-hero-eyebrow" text="Privacy settings hub" />
+                        <Label styleClass="patient-hero-title" text="Manage how we collect your data and use it." wrapText="true" />
+                     </children>
+                  </VBox>
+                  <FlowPane fx:id="cardContainer" alignment="TOP_CENTER" hgap="18" prefWrapLength="1000" vgap="18">
+                     <children>
+                        <VBox prefHeight="150.0" prefWidth="500.0" spacing="12">
+                           <padding>
+                              <Insets bottom="18" left="18" right="18" top="18" />
+                           </padding>
+                           <children>
+                              <HBox alignment="TOP_LEFT" spacing="12">
+                                 <children>
+                                    <StackPane maxHeight="46" maxWidth="46" minHeight="46" minWidth="46" prefHeight="46" prefWidth="46">
+                                       <styleClass>
+                                          <String fx:value="patient-icon-badge" />
+                                          <String fx:value="patient-icon-badge-settings" />
+                                       </styleClass>
+                                       <children>
+                                          <SVGPath content="M19.14 12.94a7.43 7.43 0 000-1.88l2.03-1.58a.5.5 0 00.12-.64l-1.92-3.32a.5.5 0 00-.6-.22l-2.39.96a7.62 7.62 0 00-1.63-.95l-.36-2.54A.5.5 0 0013.9 2h-3.8a.5.5 0 00-.49.42l-.36 2.54c-.57.22-1.12.53-1.63.95l-2.39-.96a.5.5 0 00-.6.22L2.71 8.84a.5.5 0 00.12.64l2.03 1.58a7.43 7.43 0 000 1.88l-2.03 1.58a.5.5 0 00-.12.64l1.92 3.32a.5.5 0 00.6.22l2.39-.96c.51.42 1.06.73 1.63.95l.36 2.54a.5.5 0 00.49.42h3.8a.5.5 0 00.49-.42l.36-2.54c.57-.22 1.12-.53 1.63-.95l2.39.96a.5.5 0 00.6-.22l1.92-3.32a.5.5 0 00-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1112 8a3.5 3.5 0 010 7.5z" fill="#1E293B" scaleX="0.9" scaleY="0.9" />
+                                       </children>
+                                    </StackPane>
+                                    <VBox alignment="TOP_LEFT" spacing="6">
+                                       <children>
+                                          <Label styleClass="patient-dashboard-card-title" text="Privacy &amp; Settings" />
+                                          <Label maxWidth="300" styleClass="patient-dashboard-card-copy" text="Control reminders, permissions, and account privacy options." wrapText="true" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </HBox>
+                              <Region VBox.vgrow="ALWAYS" />
+                              <Button maxWidth="Infinity" minHeight="40" onAction="#handleSettings" styleClass="secondary-button" text="Open" />
+                           </children>
+                           <styleClass>
+                              <String fx:value="patient-dashboard-card" />
+                              <String fx:value="patient-dashboard-card-wide" />
+                           </styleClass>
+                        </VBox>
+                     </children>
+                  </FlowPane>
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+   </center>
+   <bottom>
+      <HBox alignment="CENTER_LEFT" spacing="10">
+         <padding>
+            <Insets bottom="18" left="24" right="24" top="12" />
+         </padding>
+         <Label styleClass="patient-footer-text" text="SafeX patient portal" />
+         <Region HBox.hgrow="ALWAYS" />
+         <Label styleClass="patient-footer-text" text="v0.0.1" />
+      </HBox>
+   </bottom>
+</BorderPane>
